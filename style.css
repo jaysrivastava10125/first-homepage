@@ -1,0 +1,92 @@
+@font-face {
+    font-family: dance;
+    src: url(./DancingScript-Bold.ttf);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: dance;
+}
+html,body{
+    height:100%;
+    width:100%;
+}
+#main{
+    background-image: url(./bgi.png);
+    background-color: rgb(255, 255, 255);
+    height: 100%;
+    width: 100%;
+}
+#navbar{
+    display: flex;
+    justify-content:space-between;
+}
+#navbar a{
+    color: tomato;
+    padding-top: 10px;
+    text-decoration: none;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-weight: bold;
+    font-size: 20px;
+
+}
+#navbar p{
+    font-weight: bolder;
+    font-size: 26px;
+}
+#main>h1{
+    position: absolute;
+    font-size: 280px;
+    top: 45px;
+    left:20px;
+}
+#btmleft{
+    position: absolute;
+    width:300px;
+    height:125px;
+    bottom: 90px;
+    left:30px;
+}
+#btmleft h4,#btmleft h3{
+    font-weight: bolder;
+    padding-top: 10px;
+    font-size: 25px;
+}
+#btmleft p{
+    padding-top: 2px;
+    font-weight: 600;   
+}
+#btmbar{
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    bottom: 10px;
+    right: 20px;
+    left: 20px;
+}
+#btmbar a{
+    font-size: 20px;
+    text-decoration: none;
+    color: tomato;
+
+}
+#main>img{
+    position: absolute;
+}
+#img1{
+    top: 350px;
+    height: 230px;
+    left: 630px;
+}
+#img3{
+    top: 470px;
+    left: 750px;
+    height: 200px;
+}#img2{
+    top: 250px;
+    left: 850px;
+    height: 260px;
+}
